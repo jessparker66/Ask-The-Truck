@@ -10,5 +10,5 @@ It is NOT in this repo, NOT in my page, and NOT in the browser.
 I checked: searching this repo for "AIza" finds nothing.
 
 ## Links
-- Live site: https://jessparker66.github.io/ask-the-truck/
+- Live site: https://jessparker66.github.io/Ask-The-Truck/
 - proxy-key: https://proxy-key-fl7f.onrender.com
