@@ -1,0 +1,54 @@
+body {
+    background-color: #fff8e7;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+h1 {
+    color: #7a1f1f;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* The question box */
+#question {
+    border: 2px solid #7a1f1f;
+    border-radius: 8px;
+}
+
+/* The Ask button */
+#ask-btn {
+    background-color: #f4a300;
+    color: #7a1f1f;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 24px;
+}
+
+#ask-btn:hover {
+    background-color: #7a1f1f;
+    color: #f4a300;
+}
+
+/* The status message */
+#status {
+    color: #7a1f1f;
+    font-style: italic;
+}
+
+/* The answer card (only shows once there's an answer) */
+.answer-card {
+    background-color: white;
+    border-left: 6px solid #f4a300;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 1rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    line-height: 1.6;
+}
+
+/* Hide the empty card until there's an answer */
+.answer-card:empty {
+    display: none;
+}
